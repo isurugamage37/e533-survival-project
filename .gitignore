@@ -1,0 +1,47 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE configurations
+.idea/
+.vscode/
+
+# macOS files
+.DS_Store
+
+# Log files
+*.log
+
+# Backup files
+*.bak
+*_backup.py
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Raw datasets
+data/
+
+# Patient-level results
+results/**/patient_predictions.csv
+results/single_patient/
+
+# Previous exploratory experiments
+results/original_experiments/
+results/ibs/original_variable_intervals/
+
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+
+# Jupyter checkpoints
+.ipynb_checkpoints/

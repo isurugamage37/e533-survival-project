@@ -1,0 +1,10 @@
+Platform: macOS-27.0.1-arm64-arm-64bit
+Processor: arm
+Architecture: arm64
+Python: 3.11.0
+PyTorch: 2.15.0
+PyTorch_CPU_Threads: 6
+CUDA_Available: False
+MPS_Available: True
+Inference_Warmup_Runs: 10
+Inference_Repeats: 100
