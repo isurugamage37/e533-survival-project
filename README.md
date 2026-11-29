@@ -127,9 +127,9 @@ Install dependencies:
 
 Create the dataset directory:
 
-    mkdir -p data
+    python load_data.py
 
-Place the PBC2 dataset at `data/pbc2.csv`.
+Creates `data/pbc2.csv`
 
 ## Running the Experiments
 
