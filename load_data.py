@@ -94,7 +94,7 @@ def validate(df):
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser = argparse.ArgumentParser(description="Download the PBC2 dataset to data/pbc2.csv")
     parser.add_argument("--force", action="store_true",
                         help="overwrite an existing data/pbc2.csv")
     args = parser.parse_args()

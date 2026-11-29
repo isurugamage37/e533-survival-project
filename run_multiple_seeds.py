@@ -32,7 +32,7 @@ def main():
     all_results = []
 
     for seed in SEEDS:
-        print("\\n" + "=" * 55)
+        print("\n" + "=" * 55)
         print(f"RUNNING EXPERIMENT WITH SEED {seed}")
         print("=" * 55)
 
@@ -95,13 +95,13 @@ def main():
         index=False,
     )
 
-    print("\\n" + "=" * 55)
+    print("\n" + "=" * 55)
     print("FINAL RESULTS: FIVE RANDOM SEEDS")
     print("=" * 55)
 
     print(summary.to_string(index=False))
 
-    print("\\nSaved:")
+    print("\nSaved:")
     print("results/all_seeds.csv")
     print("results/seed_summary.csv")
 

@@ -4,4 +4,4 @@ scikit-learn>=1.4
 lifelines>=0.30
 torch>=2.2
 matplotlib>=3.8
-pyreader>=0.5
+pyreadr>=0.5
