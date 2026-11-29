@@ -1,6 +1,7 @@
-numpy>=1.26
+numpy>=2.0
 pandas>=2.0
 scikit-learn>=1.4
 lifelines>=0.30
 torch>=2.2
 matplotlib>=3.8
+pyreader>=0.5
