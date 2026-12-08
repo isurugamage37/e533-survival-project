@@ -87,7 +87,7 @@ def evaluate_cox_ph(model, split, selected_features):
 
 
 def run_cox(train, val, test):
-    print("\\n========== COX PH ==========")
+    print("\n========== COX PH ==========")
 
     model, selected_features = train_cox_ph(train)
 
